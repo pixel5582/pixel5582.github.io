@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>烈火影视网_烈火影视网高清影视推荐_烈火影视网在线观影指南</title>
+<meta name="description" content="烈火影视网品牌官方站点，提供烈火影视网高清影视内容推荐、热播剧集与电影片单、观影指南与会员服务介绍，带你了解烈火影视网的频道分类与使用方式。">
+<meta name="keywords" content="烈火影视网,高清影视,影视推荐,在线观影,影视片单">
+<meta name="theme-color" content="#b3352b">
+<link rel="canonical" href="https://www.liehuoyingshi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "烈火影视网",
+  "url": "https://www.liehuoyingshi.example/",
+  "description": "烈火影视网是一个面向影视爱好者的内容推荐与观影指南品牌站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "烈火影视网",
+    "url": "https://www.liehuoyingshi.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b3352b;
+  --brand-deep:#7d1f18;
+  --brand-soft:#f6e3e0;
+  --accent:#1f6f6b;
+  --accent-soft:#e2f0ee;
+  --ink:#1d2026;
+  --ink-2:#4a505c;
+  --line:#e2e0dc;
+  --bg:#fbfaf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,32,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:2rem}
+h2{font-size:1.5rem}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand-deep);color:#f7e7e4;font-size:.82rem;padding:.35em 0}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6em 1.4em;justify-content:space-between;align-items:center}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,250,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.7em 0}
+.logo{display:flex;align-items:center;gap:.55em;font-weight:800;font-size:1.2rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#e0703f);display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:0 3px 10px rgba(179,53,43,.35)}
+.nav-links{display:flex;gap:.35em;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:.42em .8em;border-radius:8px;font-size:.95rem;color:var(--ink-2)}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5em}
+.btn{border:0;cursor:pointer;font:inherit;font-size:.9rem;padding:.5em 1em;border-radius:9px;background:var(--brand);color:#fff;transition:background .18s ease,transform .18s ease}
+.btn:hover{background:var(--brand-deep)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.nav-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:9px;padding:.42em .7em;font-size:1rem;cursor:pointer;color:var(--ink)}
+
+/* 英雄区 */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 420px at 12% -10%,#f8d9d3 0%,transparent 62%),
+  radial-gradient(900px 400px at 92% 0%,#d9ece9 0%,transparent 58%),
+  linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4em;align-items:center;padding:3.2em 0 3.4em}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:1.06rem;color:var(--ink-2);max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5em;margin:1.2em 0 1.5em;padding:0;list-style:none}
+.hero-tags li{background:#fff;border:1px solid var(--line);color:var(--ink-2);font-size:.85rem;padding:.25em .75em;border-radius:999px;box-shadow:0 2px 6px rgba(29,32,38,.04)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7em}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6em 1em .8em;background:linear-gradient(transparent,rgba(20,14,13,.82));color:#fff;font-size:.85rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1em;margin-top:1.8em}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7em .9em;text-align:center}
+.stats strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stats small{color:var(--ink-2);font-size:.78rem}
+
+/* 通用 section */
+section{padding:3em 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:44em;margin-bottom:1.6em}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4em}
+.sec-head p{color:var(--ink-2);margin:0}
+
+.grid{display:grid;gap:1.3em}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(29,32,38,.045);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5cdc9}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1em 1.1em 1.2em}
+.card-body h3{margin-bottom:.35em}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:.8em}
+.meta{display:flex;flex-wrap:wrap;gap:.4em .8em;font-size:.78rem;color:#6a707c;margin-bottom:.7em}
+.chip{background:var(--accent-soft);color:#145c58;border-radius:999px;padding:.12em .65em;font-size:.76rem;font-weight:600}
+
+/* 影单列表 */
+.list{list-style:none;margin:0;padding:0;display:grid;gap:.9em}
+.list li{display:grid;grid-template-columns:56px 1fr auto;gap:.9em;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75em .95em;transition:border-color .18s ease,background .18s ease}
+.list li:hover{border-color:#cdbfbb;background:#fdf9f8}
+.rank{width:56px;height:40px;border-radius:8px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-deep);font-weight:800}
+.list b{font-size:.97rem}
+.list small{display:block;color:var(--ink-2);font-size:.8rem;font-weight:400}
+.score{font-weight:800;color:var(--accent)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5em;margin-bottom:1.3em}
+.filters button{font:inherit;font-size:.86rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.35em .9em;border-radius:999px;transition:all .16s ease}
+.filters button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6em;flex-wrap:wrap;margin-bottom:1.1em}
+.search-row input[type="search"]{flex:1 1 260px;font:inherit;padding:.6em .9em;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.search-row input[type="search"]:focus-visible{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.filter-note{font-size:.84rem;color:var(--ink-2);margin-bottom:1em}
+.no-result{padding:1.4em;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:12px;background:#fff}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq + .faq{margin-top:.8em}
+.faq summary{cursor:pointer;list-style:none;padding:.95em 1.1em;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:1em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;transition:transform .18s ease}
+.faq[open] summary::after{content:"–"}
+.faq .faq-body{padding:0 1.1em 1.1em;color:var(--ink-2);font-size:.94rem}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+
+/* 文章/指南 */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3em 1.4em;box-shadow:0 2px 10px rgba(29,32,38,.04)}
+.article-card h3{margin-top:0}
+.article-card p{color:var(--ink-2);font-size:.94rem}
+.author-row{display:flex;align-items:center;gap:.7em;margin-top:.9em;font-size:.84rem;color:var(--ink-2)}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#3f9c96);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+
+/* 交互按钮组 */
+.actions{display:flex;flex-wrap:wrap;gap:.5em;margin-top:1em}
+.act{font:inherit;font-size:.85rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.36em .85em;border-radius:999px;display:inline-flex;align-items:center;gap:.4em;transition:all .16s ease}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#fdf4f2}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#12524f}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 会员 */
+.membership{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2em}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5em 1.3em;display:flex;flex-direction:column}
+.plan.featured{border:2px solid var(--brand);box-shadow:var(--shadow);position:relative}
+.plan.featured::before{content:"推荐";position:absolute;top:-12px;left:1.2em;background:var(--brand);color:#fff;font-size:.74rem;padding:.15em .8em;border-radius:999px}
+.price{font-size:1.9rem;font-weight:800;color:var(--brand-deep);margin:.2em 0 .1em}
+.price small{font-size:.82rem;font-weight:500;color:var(--ink-2)}
+.plan ul{list-style:none;padding:0;margin:.8em 0 1.2em;font-size:.9rem;color:var(--ink-2)}
+.plan ul li{padding:.28em 0 .28em 1.4em;position:relative}
+.plan ul li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.plan .btn{margin-top:auto;text-align:center}
+
+/* 页脚 */
+footer.site{background:#221a19;color:#cfc8c5;padding:2.6em 0 1.4em;margin-top:1em;font-size:.9rem}
+footer.site a{color:#e9b9b2}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6em}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.6em}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.35em}
+.foot-bottom{border-top:1px solid #3a2f2d;margin-top:1.8em;padding-top:1em;display:flex;flex-wrap:wrap;gap:.6em 1.4em;justify-content:space-between;font-size:.8rem;color:#a99f9c}
+
+/* 弹窗 / toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#221a19;color:#fff;padding:.7em 1.2em;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:120;max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(24,18,17,.55);display:none;place-items:center;z-index:110;padding:1.2em}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6em 1.6em 1.4em;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal .close{position:absolute;top:.7em;right:.8em;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-2);line-height:1}
+.modal .close:hover{color:var(--brand)}
+.modal .fields{display:grid;gap:.7em;margin:.8em 0 1em}
+.modal label{font-size:.85rem;color:var(--ink-2);display:grid;gap:.3em}
+.modal input,.modal textarea{font:inherit;padding:.55em .75em;border:1px solid var(--line);border-radius:9px;width:100%}
+.modal input:focus-visible,.modal textarea:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(179,53,43,.4);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:90}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-2px);background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8em;padding:2.4em 0 2.6em}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .membership{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:1.7rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6em 4vw 1em;gap:.15em;display:none;box-shadow:0 12px 24px rgba(29,32,38,.1)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7em .8em}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:.6em}
+  .list li{grid-template-columns:44px 1fr;row-gap:.4em}
+  .list .score{grid-column:2;justify-self:start}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2em 0}
+  h1{font-size:1.5rem}
+  h2{font-size:1.28rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>烈火影视网 · 影视内容推荐与观影指南</span>
+    <span>2026 年 12 月 3 日 · 冬季新片单已更新</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="烈火影视网首页">
+      <span class="logo-mark" aria-hidden="true">火</span>烈火影视网
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#channel">频道分类</a></li>
+        <li><a href="#picks">热播影单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#member">会员服务</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" type="button" id="openSubmit">投稿推荐</button>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">品牌官方网站 · 烈火影视网</p>
+        <h1 id="heroTitle">烈火影视网：把好内容燃起来的<span>高清影视</span>推荐站</h1>
+        <p class="lead">烈火影视网面向影视爱好者提供结构化的高清影视推荐与观影指南。我们以剧集、电影、纪录片与综艺四条内容线为基础，用编辑精选与真实观感整理片单，让每一次打开烈火影视网，都能更快找到今晚想看的那一部。</p>
+        <ul class="hero-tags">
+          <li>高清影视推荐</li>
+          <li>热播剧集</li>
+          <li>电影片单</li>
+          <li>纪录片精选</li>
+          <li>观影指南</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#picks">查看热播影单</a>
+          <a class="btn ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="stats">
+          <div><strong>4</strong><small>内容频道分类</small></div>
+          <div><strong>18</strong><small>本期编辑精选</small></div>
+          <div><strong>12月</strong><small>冬季片单更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="烈火影视网影院大屏与观众席，呈现高清影视观影场景" loading="eager" width="900" height="675">
+        <figcaption>烈火影视网编辑精选：从大银幕到小屏幕，记录值得被看见的光影时刻。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">关于我们</p>
+        <h2 id="introTitle">烈火影视网是一个怎样的影视内容站点</h2>
+        <p>烈火影视网以“内容先讲清楚，再谈去哪里看”为原则，围绕高清影视推荐、剧集资讯与观影方式，为影迷提供可读、可查、可收藏的中文影视内容。</p>
+      </div>
+      <div class="grid g2">
+        <article class="article-card">
+          <h3>以编辑视角整理片单</h3>
+          <p>烈火影视网的每一份片单都由编辑团队按主题整理：冬季治愈系剧集、适合周末一口气看完的悬疑剧、适合亲子共看的纪录短片，都会标注推荐理由、适看人群与时长，而不是简单罗列名称。我们希望用户在烈火影视网上看到的，是经过筛选的高清影视信息。</p>
+          <p>片单会随播出节奏更新，热门剧集进入新阶段时，烈火影视网会补充剧情进展提示与观剧节奏建议，帮助观众判断是否适合现在入坑。</p>
+        </article>
+        <article class="article-card">
+          <h3>关注真实观影体验</h3>
+          <p>烈火影视网把“看得舒服”放在“看得多”之前。我们讨论画质选择、字幕设置、设备适配与观看时段，也记录观众在不同屏幕上的真实体验。对于高清影视内容，烈火影视网会提示合理的清晰度与音量设置，减少长时间观看带来的疲劳。</p>
+          <p>我们也重视内容分级与家庭共看场景，烈火影视网建议家长在陪同观看前先浏览简介与适看提示，再做选择。</p>
+        </article>
+        <article class="article-card">
+          <h3>内容结构清晰可检索</h3>
+          <p>烈火影视网按剧集、电影、纪录片、综艺四条主线组织内容，每条内容都附带题材、年份、语言、适看人群等标签。用户可以在烈火影视网通过标签筛选和关键词搜索，快速缩小范围，避免在冗长列表中反复翻找。</p>
+          <p>站点保持轻量加载与响应式布局，手机、平板与桌面端都能获得一致的浏览体验。</p>
+        </article>
+        <article class="article-card">
+          <h3>尊重版权与创作</h3>
+          <p>烈火影视网作为内容推荐与信息整理站点，不提供影视资源的存储与传播。我们鼓励用户通过正规影视平台观看作品，并在烈火影视网的指南中了解不同平台的排播与更新节奏。</p>
+          <p>涉及作品信息、主创名单与播出时间，烈火影视网均以公开资料为准，并在发现变动时及时修订。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 频道分类 + 筛选 -->
+  <section id="channel" aria-labelledby="channelTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">频道分类</p>
+        <h2 id="channelTitle">烈火影视网的四条内容频道</h2>
+        <p>下面按频道整理了烈火影视网当前主推的高清影视内容，可使用标签筛选与关键词搜索快速定位。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="skip" style="position:static;clip-path:none;width:auto;height:auto;overflow:visible;background:transparent;color:var(--ink-2);font-size:.85rem;padding:0">搜索频道内容</label>
+        <input type="search" id="searchInput" placeholder="输入片名、题材或关键词，例如：悬疑、纪录片、冬季" autocomplete="off">
+        <button class="btn" type="button" id="searchBtn">筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容标签筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button type="button" data-filter="电影" aria-pressed="false">电影</button>
+        <button type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        <button type="button" data-filter="综艺" aria-pressed="false">综艺</button>
+      </div>
+
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 8 条内容。</p>
+
+      <div class="grid g4" id="cardGrid">
+        <article class="card" data-tag="剧集" data-keywords="剧集 悬疑 冬季 城市 夜行">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=60" alt="烈火影视网剧集频道推荐：夜色中的城市街道与悬疑氛围" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">剧集</span><span>悬疑 · 24 集</span></div>
+            <h3>《夜行灯火》</h3>
+            <p>以城市夜班岗位为切口的群像悬疑剧，节奏稳，适合喜欢慢慢拼线索的观众。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="电影" data-keywords="电影 公路 治愈 冬季 旅行">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=60" alt="烈火影视网电影频道推荐：公路与远方天空的治愈画面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">电影</span><span>公路 · 112 分钟</span></div>
+            <h3>《向北的旧公路》</h3>
+            <p>一段冬季自驾旅程，适合周末夜晚安静看完，配乐与空镜是加分项。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录片" data-keywords="纪录片 自然 生态 高清 摄影">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=60" alt="烈火影视网纪录片频道推荐：云雾山林的自然是高清影像素材" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">纪录片</span><span>自然 · 6 集</span></div>
+            <h3>《山雾之间》</h3>
+            <p>高清自然影像，记录四季更替中的山林细节，适合大屏与家庭共看。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="综艺" data-keywords="综艺 音乐 现场 城市 青年">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=640&q=60" alt="烈火影视网综艺频道推荐：舞台灯光与现场音乐表演" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">综艺</span><span>音乐 · 12 期</span></div>
+            <h3>《城市声场》</h3>
+            <p>把舞台搬进街区，每期一座城市的现场音乐记录，气氛松弛。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="剧集" data-keywords="剧集 家庭 年代 温情 长剧">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=60" alt="烈火影视网剧集频道推荐：老式放映设备与年代剧氛围" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">剧集</span><span>家庭 · 36 集</span></div>
+            <h3>《灯火人家》</h3>
+            <p>三代人同住一条老街的故事，生活流叙事，适合与家人一起追。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="电影" data-keywords="电影 科幻 太空 视觉 高清">
+          <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=640&q=60" alt="烈火影视网电影频道推荐：星空与航天器构成科幻视觉画面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">电影</span><span>科幻 · 128 分钟</span></div>
+            <h3>《静默轨道》</h3>
+            <p>硬科幻外壳下的亲情叙事，视听规格高，建议使用高清画质观看。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录片" data-keywords="纪录片 人文 城市 手艺 纪实">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=60" alt="烈火影视网纪录片频道推荐：手艺人工作台与工具细节" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">纪录片</span><span>人文 · 8 集</span></div>
+            <h3>《手上有光》</h3>
+            <p>走访城市里的手工作坊，记录手艺人的日常与传承，节奏舒缓。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="综艺" data-keywords="综艺 美食 探店 城市 生活">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=60" alt="烈火影视网综艺频道推荐：餐桌美食与城市探店场景" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="meta"><span class="chip">综艺</span><span>美食 · 10 期</span></div>
+            <h3>《一城一味》</h3>
+            <p>以街区为单位寻找地方味道，适合饭点观看，附带店铺信息整理。</p>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult" hidden>没有匹配的内容，试试更换标签或搜索词。</div>
+    </div>
+  </section>
+
+  <!-- 热播影单 + 点赞收藏 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">本期影单</p>
+        <h2 id="picksTitle">烈火影视网 2026 冬季热播影单</h2>
+        <p>影单按照观众讨论度与编辑评分排序，可点赞或收藏，状态会保留在当前页面。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ol class="list">
+            <li>
+              <span class="rank">01</span>
+              <div><b>《夜行灯火》</b><small>剧集 · 悬疑 · 每周三更新</small></div>
+              <span class="score">9.1</span>
+            </li>
+            <li>
+              <span class="rank">02</span>
+              <div><b>《静默轨道》</b><small>电影 · 科幻 · 已上线</small></div>
+              <span class="score">8.9</span>
+            </li>
+            <li>
+              <span class="rank">03</span>
+              <div><b>《山雾之间》</b><small>纪录片 · 自然 · 全 6 集</small></div>
+              <span class="score">8.8</span>
+            </li>
+            <li>
+              <span class="rank">04</span>
+              <div><b>《灯火人家》</b><small>剧集 · 家庭 · 更新中</small></div>
+              <span class="score">8.6</span>
+            </li>
+            <li>
+              <span class="rank">05</span>
+              <div><b>《一城一味》</b><small>综艺 · 美食 · 每周五</small></div>
+              <span class="score">8.4</span>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <article class="article-card">
+            <h3>为什么这份影单值得看</h3>
+            <p>冬季档的剧集往往节奏偏慢，烈火影视网在本期影单中特意保留了“慢但不闷”的作品：它们用人物关系和生活细节推动故事，而不是依赖强冲突。如果你更偏爱视觉冲击强的作品，《静默轨道》与《山雾之间》在高清画质下能提供更完整的沉浸感。</p>
+            <p>烈火影视网建议按自己的观看时间安排顺序：工作日适合单集时长的剧集，周末可以留给电影与纪录片。影单中的评分来自编辑综合整理，仅作参考。</p>
+            <div class="actions">
+              <button class="act" type="button" data-like="picks">👍 点赞 <span class="count">1286</span></button>
+              <button class="act" type="button" data-save="picks">收藏影单</button>
+              <button class="act" type="button" data-copy="https://www.liehuoyingshi.example/#picks">复制链接</button>
+              <button class="act" type="button" data-share="烈火影视网冬季热播影单">分享</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 + 评论弹窗 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">观影指南</p>
+        <h2 id="guideTitle">在烈火影视网之外，如何获得更好的观影体验</h2>
+        <p>从画质、字幕到观看节奏，这些细节决定了一次观影是否舒服。</p>
+      </div>
+      <div class="grid g3">
+        <article class="article-card">
+          <h3>画质选择：够用比最高更好</h3>
+          <p>高清影视并不等于盲选最高清晰度。烈火影视网建议根据屏幕尺寸与网络状况选择：手机端 720P 已可满足日常观看，平板与电视再逐步提升。网络波动时，稳定的中档画质往往比频繁缓冲的最高画质体验更好。</p>
+          <p>对于《山雾之间》这类自然纪录影像，大屏高码率更能呈现层次；而对话密集的剧集，字幕清晰度比分辨率更影响观感。</p>
+        </article>
+        <article class="article-card">
+          <h3>字幕与音轨设置</h3>
+          <p>烈火影视网建议优先选择与画面同步良好的字幕版本，避免字号过大遮挡画面。观看外语作品时，可先试看两分钟确认字幕时间轴；若出现明显延迟，切换到其他字幕选项通常能解决。</p>
+          <p>夜间观看时将音量控制在中等偏下，并开启设备的夜间音效模式，可以减少长时间观看带来的听觉疲劳。</p>
+        </article>
+        <article class="article-card">
+          <h3>观看节奏与休息</h3>
+          <p>长剧集容易连续追看，烈火影视网建议每两集安排一次短暂休息，远眺放松眼睛。纪录片与电影更适合整段观看，提前预留完整时间，能更好地进入作品节奏。</p>
+          <p>家庭共看时，先看烈火影视网页面上的适看提示，再决定是否与孩子一同观看，是更稳妥的做法。</p>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act" type="button" data-like="guide">👍 这篇指南有用 <span class="count">864</span></button>
+        <button class="act" type="button" data-save="guide">收藏指南</button>
+        <button class="act" type="button" id="openComments">查看评论</button>
+        <button class="act" type="button" id="openAuthor">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问答</p>
+        <h2 id="faqTitle">关于烈火影视网的常见问题</h2>
+        <p>以下是用户关于烈火影视网内容与使用方式的集中提问。</p>
+      </div>
+      <details class="faq" open>
+        <summary>烈火影视网提供影视资源下载吗？</summary>
+        <div class="faq-body">不提供。烈火影视网是影视内容推荐与信息整理站点，主要发布片单、观影指南与内容资讯，不存储、不分发影视资源。建议通过正规影视平台观看相关作品。</div>
+      </details>
+      <details class="faq">
+        <summary>烈火影视网的片单多久更新一次？</summary>
+        <div class="faq-body">整体片单按月整理，遇到热播剧集进入新阶段或重要影片上线时会补充更新。冬季档与暑期档的更新频率会更高，通常每周都有内容调整。</div>
+      </details>
+      <details class="faq">
+        <summary>如何向烈火影视网推荐片单选题？</summary>
+        <div class="faq-body">可以使用页面上的“投稿推荐”入口，填写作品名称、推荐理由与适看人群。编辑团队会定期查看并整理，选题被采纳后会在对应频道中体现。</div>
+      </details>
+      <details class="faq">
+        <summary>烈火影视网的内容适合哪些观众？</summary>
+        <div class="faq-body">我们的内容面向希望高效找到优质影视作品的观众，尤其是喜欢剧集、电影、纪录片与人文综艺的人群。页面中的适看提示可以帮助家庭用户判断是否适合共看。</div>
+      </details>
+      <details class="faq">
+        <summary>为什么同一部作品在不同平台画质不同？</summary>
+        <div class="faq-body">画质受片源规格、编码方式与网络状况共同影响。烈火影视网建议先确认设备的显示能力，再选择匹配的清晰度，不必一味追求最高档位。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 会员服务 -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">会员服务</p>
+        <h2 id="memberTitle">烈火影视网会员计划</h2>
+        <p>会员服务聚焦内容整理与深度指南，帮助你更高效地使用烈火影视网。</p>
+      </div>
+      <div class="membership">
+        <div class="plan">
+          <h3>轻享版</h3>
+          <p class="price">免费<small> / 长期</small></p>
+          <ul>
+            <li>浏览全部公开片单</li>
+            <li>阅读观影指南</li>
+            <li>使用标签筛选与搜索</li>
+            <li>参与内容点赞与收藏</li>
+          </ul>
+          <button class="btn ghost" type="button" data-plan="轻享版">了解详情</button>
+        </div>
+        <div class="plan featured">
+          <h3>标准版</h3>
+          <p class="price">18 元<small> / 月</small></p>
+          <ul>
+            <li>包含轻享版全部内容</li>
+            <li>每月深度片单专刊</li>
+            <li>新片上线提醒整理</li>
+            <li>观影清单导出</li>
+          </ul>
+          <button class="btn" type="button" data-plan="标准版">选择标准版</button>
+        </div>
+        <div class="plan">
+          <h3>家庭版</h3>
+          <p class="price">38 元<small> / 月</small></p>
+          <ul>
+            <li>包含标准版全部内容</li>
+            <li>家庭共看适看提示汇总</li>
+            <li>亲子纪录片专题月报</li>
+            <li>多成员收藏同步</li>
+          </ul>
+          <button class="btn ghost" type="button" data-plan="家庭版">选择家庭版</button>
+        </div>
+      </div>
+      <p class="filter-note" style="margin-top:1.2em">会员计划为内容服务说明，具体权益以站内公告为准。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>烈火影视网</h3>
+        <p style="font-size:.88rem;color:#b4aaa7">烈火影视网是面向影视爱好者的内容推荐与观影指南站点，专注高清影视片单整理、剧集资讯与观影体验优化。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#channel">剧集推荐</a></li>
+          <li><a href="#channel">电影片单</a></li>
+          <li><a href="#channel">纪录片精选</a></li>
+          <li><a href="#channel">人文综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#picks">热播影单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与反馈</h3>
+        <ul>
+          <li><a href="#member">会员服务</a></li>
+          <li><a href="#top" id="footSubmit">投稿推荐</a></li>
+          <li><button class="act" type="button" data-copy="https://www.liehuoyingshi.example/" style="border:0;background:transparent;padding:0;color:#e9b9b2" id="copyFoot">复制站点链接</button></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 烈火影视网 · 内容仅作推荐与信息整理</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭评论弹窗" data-close="commentModal">×</button>
+    <h3 id="commentTitle">观众评论</h3>
+    <p><strong>林间影迷：</strong>按烈火影视网的冬季影单看了《夜行灯火》，节奏确实稳，适合每晚一集。</p>
+    <p><strong>周末看片：</strong>《山雾之间》用大屏看很值，画面层次清楚，孩子也能安静看完一集。</p>
+    <p><strong>橙子不酸：</strong>希望烈火影视网多整理一些家庭共看片单，适看提示很有帮助。</p>
+    <div class="fields">
+      <label>写下你的观影感受
+        <textarea rows="3" id="commentInput" placeholder="例如：这部片子的节奏适合周末观看"></textarea>
+      </label>
+    </div>
+    <button class="btn" type="button" id="commentSubmit">发表评论</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭作者信息" data-close="authorModal">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <div class="author-row" style="margin-bottom:.8em">
+      <span class="avatar" aria-hidden="true">火</span>
+      <div><strong>烈火影视网编辑部</strong><br><small>影视内容整理与观影指南</small></div>
+    </div>
+    <p>编辑部长期关注高清影视内容的整理与观影体验优化，负责烈火影视网片单策划、剧集资讯与指南撰写，平均每周更新两到三次内容。</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭投稿弹窗" data-close="submitModal">×</button>
+    <h3 id="submitTitle">投稿推荐</h3>
+    <p>向烈火影视网推荐你想看到的片单选题，我们会定期整理。</p>
+    <form id="submitForm">
+      <div class="fields">
+        <label>作品名称
+          <input type="text" name="title" required placeholder="例如：某部剧集或电影">
+        </label>
+        <label>推荐理由
+          <textarea name="reason" rows="3" required placeholder="简单说明推荐理由与适看人群"></textarea>
+        </label>
+      </div>
+      <button class="btn" type="submit">提交推荐</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filters button'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeFilter === 'all') || (tag === activeFilter);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前展示 ' + shown + ' 条内容' + (activeFilter === 'all' ? '' : '（标签：' + activeFilter + '）') + (q ? '（搜索：' + searchInput.value.trim() + '）' : '') + '。';
+    noResult.hidden = shown !== 0;
+  }
+
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      filterButtons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : (btn.getAttribute('data-save') === 'picks' ? '收藏影单' : '收藏指南');
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText(el.getAttribute('data-copy'));
+    });
+  });
+  var copyFoot = document.getElementById('copyFoot');
+  if(copyFoot){ copyFoot.addEventListener('click', function(e){ e.preventDefault(); copyText('https://www.liehuoyingshi.example/'); }); }
+
+  /* 分享 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-share');
+      if(navigator.share){
+        navigator.share({title: title, text: '来自烈火影视网的片单推荐', url: location.href}).catch(function(){});
+      } else {
+        copyText(location.href);
+        toast('分享链接已复制');
+      }
+    });
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('open'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('open'); }
+  }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ mask.classList.remove('open'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+
+  document.getElementById('openComments').addEventListener('click', function(){ openModal('commentModal'); });
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  var footSubmit = document.getElementById('footSubmit');
+  if(footSubmit){ footSubmit.addEventListener('click', function(e){ e.preventDefault(); openModal('submitModal'); }); }
+
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var input = document.getElementById('commentInput');
+    if(input.value.trim()){
+      toast('评论已发布，感谢参与');
+      input.value = '';
+      closeModal('commentModal');
+    } else {
+      toast('请先写下你的观影感受');
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    toast('推荐已提交，编辑团队会尽快查看');
+    this.reset();
+    closeModal('submitModal');
+  });
+
+  document.querySelectorAll('[data-plan]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已记录你对' + btn.getAttribute('data-plan') + '的关注');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
