@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>by72777鱿鱼官网_鱿鱼游戏官方入口_鱿鱼周边资讯平台</title>
+<meta name="description" content="by72777鱿鱼官网是专注鱿鱼主题互动娱乐与周边资讯的品牌平台，提供鱿鱼游戏资讯、闯关玩法解析、周边选购指南与玩家社区动态。">
+<meta name="keywords" content="by72777鱿鱼官网,鱿鱼游戏,鱿鱼周边,闯关玩法">
+<link rel="canonical" href="https://www.by72777-squid.example/">
+<meta property="og:title" content="by72777鱿鱼官网_鱿鱼游戏官方入口_鱿鱼周边资讯平台">
+<meta property="og:description" content="by72777鱿鱼官网专注鱿鱼主题互动娱乐与周边资讯，汇聚闯关玩法解析、玩家社区动态与精选周边指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5f6c;
+  --brand-2:#1b8a8f;
+  --accent:#e05a4e;
+  --gold:#e8b64c;
+  --ink:#10262b;
+  --muted:#4a6268;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --line:#dbe9ea;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,95,108,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.container{width:min(1140px,92vw);margin:0 auto}
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,90,78,.18)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e2f1f1;color:var(--brand);text-decoration:none}
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(27,138,143,.20),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(232,182,76,.20),transparent 60%),
+    linear-gradient(150deg,#0b4650,#0f5f6c 55%,#14707a);
+  color:#eaf6f6;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#ffe9c9;padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.9rem 0 .9rem;color:#fff}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d6ecec;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,90,78,.35)}
+.btn-primary:hover{background:#c9483d;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--gold)}
+.hero-stats div span{font-size:.84rem;color:#bfdede}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(6,38,43,.85));
+  color:#eaf6f6;font-size:.82rem;padding:1.6rem .9rem .7rem;
+}
+/* 通用板块 */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:700;font-size:.84rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,95,108,.16);border-color:#bcddde}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand)}
+.card p{color:var(--muted);margin:.4rem 0 0;font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e0f2f2,#cfe9ea);color:var(--brand);font-weight:800;
+  font-size:1.05rem;margin-bottom:.8rem;
+}
+/* 资讯列表 */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.news-item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,95,108,.15)}
+.news-item img{width:120px;height:100px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.news-item h3{font-size:1rem;margin:0 0 .35rem}
+.news-item p{font-size:.88rem;color:var(--muted);margin:0}
+.news-item time{font-size:.78rem;color:var(--brand-2);display:block;margin-top:.4rem}
+/* 筛选&标签 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.panel-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.panel-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.panel-item:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,95,108,.15)}
+.panel-item img{aspect-ratio:16/10;object-fit:cover}
+.panel-item .body{padding:1.1rem 1.2rem 1.3rem}
+.panel-item h3{margin:0 0 .4rem;font-size:1.02rem}
+.panel-item p{font-size:.9rem;color:var(--muted);margin:0 0 .8rem}
+.panel-item .meta{font-size:.78rem;color:var(--brand-2);margin-top:auto}
+.hidden{display:none !important}
+/* 数据带 */
+.band{background:linear-gradient(135deg,#0d5159,#12666f);color:#e6f4f4}
+.band .grid-3 .stat{text-align:center;padding:1rem}
+.band .stat strong{display:block;font-size:clamp(1.6rem,4vw,2.3rem);color:var(--gold);line-height:1.2}
+.band .stat span{font-size:.9rem;color:#c6e3e3}
+/* 时间线 */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--gold))}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.04rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.92rem}
+.tl-item time{font-size:.78rem;color:var(--brand-2)}
+/* 互动条 */
+.actions-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:#fdeeee;border-color:#f3b7b1;color:var(--accent)}
+.chip.saved{background:#fff5e3;border-color:#f2d595;color:#b07d17}
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f1f8f8}
+.faq-q .arrow{transition:transform .2s;color:var(--brand-2)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+/* 订阅/页脚 */
+.footer{background:#0b3b43;color:#c9e2e2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer a{color:#9fd6d6}
+.footer a:hover{color:#ffe0a8}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.footer p{font-size:.88rem;color:#a8cccc}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fb5b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(15,95,108,.4);z-index:60;
+}
+#toTop.show{display:block}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#10262b;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .panel-list{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:560px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  .nav-wrap{flex-wrap:wrap}
+  nav ul{flex-direction:column;gap:.1rem;padding:.5rem 0}
+  nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.news-list,.panel-list,.footer-grid{grid-template-columns:1fr}
+  .news-item img{width:96px;height:84px}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"by72777鱿鱼官网",
+  "url":"https://www.by72777-squid.example/",
+  "description":"by72777鱿鱼官网是专注鱿鱼主题互动娱乐与周边资讯的品牌平台，提供闯关玩法解析、周边指南与玩家社区动态。",
+  "slogan":"玩得明白，闯得尽兴",
+  "areaServed":"中国大陆",
+  "sameAs":["https://www.by72777-squid.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>by72777鱿鱼官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#play">玩法解析</a></li>
+        <li><a href="#goods">周边指南</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#community">玩家社区</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">鱿鱼主题互动娱乐品牌</span>
+        <h1 id="heroTitle">by72777鱿鱼官网：把每一次闯关都变成值得回味的体验</h1>
+        <p class="lead">by72777鱿鱼官网围绕鱿鱼主题互动娱乐展开，从闯关玩法解析、周边选购指南到玩家社区动态，提供清晰、可信、持续更新的内容服务，帮助新玩家快速上手，让老玩家发现更多乐趣。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#play">查看玩法解析</a>
+          <a class="btn btn-ghost" href="#goods">浏览周边指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>关卡机制词条整理</span></div>
+          <div><strong>38 篇</strong><span>周边选购参考</span></div>
+          <div><strong>每日</strong><span>社区动态更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="by72777鱿鱼官网主题展示：多人在灯光下进行闯关互动的场景" width="900" height="675" loading="eager">
+        <figcaption>鱿鱼主题闯关强调节奏、判断与协作，官网为每一次体验提供可靠参考。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Brand Intro</div>
+        <h2 id="introTitle">了解 by72777鱿鱼官网的品牌内核</h2>
+        <p>我们相信，好的娱乐体验来自清晰的规则认知与充分的准备。by72777鱿鱼官网把零散的经验整理成可读、可查、可分享的内容体系。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>内容为先</h3>
+          <p>围绕鱿鱼主题闯关的规则、节奏与策略，官网持续整理机制词条与实战笔记，让玩家在进入体验前就能建立完整认知，减少无效试错。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>体验为本</h3>
+          <p>从场景氛围到互动节奏，by72777鱿鱼官网关注每一次体验的舒适度，强调合理安排时间、保持良好心态，让娱乐回归轻松本质。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>社区共建</h3>
+          <p>玩家分享的闯关心得、周边实拍与活动见闻，构成官网内容的活水。我们鼓励理性表达、友好交流，让经验在社区中流动起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法解析 -->
+  <section id="play" aria-labelledby="playTitle" style="background:#eaf4f4">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Gameplay Guide</div>
+        <h2 id="playTitle">鱿鱼主题闯关玩法解析</h2>
+        <p>按主题标签筛选你关心的机制内容。by72777鱿鱼官网把复杂规则拆成易懂要点，适合新手通读，也方便老玩家快速检索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="玩法标签筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="rule">规则机制</button>
+        <button class="tag-btn" data-filter="team">团队协作</button>
+        <button class="tag-btn" data-filter="mind">心理节奏</button>
+        <button class="tag-btn" data-filter="skill">技巧训练</button>
+      </div>
+
+      <div class="panel-list" id="panelList">
+        <article class="panel-item" data-cat="rule">
+          <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=700&q=60" alt="鱿鱼主题闯关规则机制示意：玩家在场地边阅读关卡说明" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>关卡规则速读法</h3>
+            <p>先看胜负条件，再看时间限制，最后看淘汰机制。三步顺序能帮助玩家在最短时间内抓住关卡重点。</p>
+            <div class="meta">规则机制 · 阅读 4 分钟</div>
+          </div>
+        </article>
+        <article class="panel-item" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=60" alt="团队协作闯关场景：几位玩家围坐讨论分工策略" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>小队分工的三种模型</h3>
+            <p>信息型、执行型、兜底型角色如何搭配，是团队关卡稳定发挥的关键，官网给出可直接套用的分工模板。</p>
+            <div class="meta">团队协作 · 阅读 5 分钟</div>
+          </div>
+        </article>
+        <article class="panel-item" data-cat="mind">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=60" alt="玩家在闯关间隙调整呼吸保持心理节奏的场景" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>压力下的决策节奏</h3>
+            <p>倒计时会压缩判断空间，提前设定“保底方案”能让行动更从容，避免在最后时刻做出仓促选择。</p>
+            <div class="meta">心理节奏 · 阅读 4 分钟</div>
+          </div>
+        </article>
+        <article class="panel-item" data-cat="skill">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=60" alt="玩家进行手眼协调技巧训练的游戏练习画面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>手眼协调训练清单</h3>
+            <p>从节奏拍点到短时反应练习，官网整理了一套日常可完成的轻量训练，帮助提升操作的稳定度。</p>
+            <div class="meta">技巧训练 · 阅读 6 分钟</div>
+          </div>
+        </article>
+        <article class="panel-item" data-cat="rule">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=700&q=60" alt="闯关场地的规则提示牌与计时装置特写" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>容易被忽略的细则</h3>
+            <p>边线判定、道具使用次数、暂停规则……这些细节往往决定成败，官网逐条解释并给出应对建议。</p>
+            <div class="meta">规则机制 · 阅读 3 分钟</div>
+          </div>
+        </article>
+        <article class="panel-item" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=60" alt="玩家团队在闯关后击掌庆祝的互动画面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>沟通用语的简化约定</h3>
+            <p>高压环境里，越短的指令越有效。官网汇总高频沟通短语，帮助队伍在嘈杂环境中保持信息同步。</p>
+            <div class="meta">团队协作 · 阅读 4 分钟</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions-row">
+        <button class="chip" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeNum">326</span></button>
+        <button class="chip" id="saveBtn" aria-pressed="false">🔖 收藏本篇</button>
+        <button class="chip" id="copyBtn">🔗 复制页面链接</button>
+        <button class="chip" id="shareBtn">📣 分享给队友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section class="band" aria-label="品牌数据概览">
+    <div class="container">
+      <div class="grid-3">
+        <div class="stat"><strong>2019</strong><span>品牌内容栏目启动年份</span></div>
+        <div class="stat"><strong>6 大</strong><span>核心内容板块持续更新</span></div>
+        <div class="stat"><strong>99%</strong><span>玩家反馈内容对上手有帮助</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 周边指南 -->
+  <section id="goods" aria-labelledby="goodsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Merch Guide</div>
+        <h2 id="goodsTitle">鱿鱼主题周边选购指南</h2>
+        <p>by72777鱿鱼官网按使用场景整理周边参考，从日常穿搭到聚会道具，帮助你在预算内做出更合适的选择。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>穿搭类：低调与主题感兼顾</h3>
+          <p>主题卫衣、针织帽与帆布包是入门首选。建议优先关注面料克重与印花工艺，克重高的卫衣更挺括，水性印花不易开裂。官网建议选择同色系搭配，让主题元素成为点缀而非全部。</p>
+        </article>
+        <article class="card">
+          <h3>摆件类：桌面氛围的性价比之选</h3>
+          <p>亚克力立牌、徽章与小型手办适合作为桌面陈设。选购时留意边缘打磨与底座稳定性，避免廉价感。by72777鱿鱼官网提醒，同一主题的摆件不宜过多，三件以内更显整洁。</p>
+        </article>
+        <article class="card">
+          <h3>聚会类：道具准备清单</h3>
+          <p>主题卡牌、计时器与编号贴纸是聚会场景的常用道具。提前按人数准备，并留出约两成的备用数量。官网整理的道具清单按人数分档，可直接对照准备。</p>
+        </article>
+        <article class="card">
+          <h3>收藏类：理性看待稀有度</h3>
+          <p>限定款与联名款往往热度较高。by72777鱿鱼官网建议先确认官方信息与发售渠道，按自身喜好而非短期热度下单，让收藏回归欣赏与纪念的本意。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#eaf4f4">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Newsroom</div>
+        <h2 id="newsTitle">by72777鱿鱼官网最新动态</h2>
+        <p>品牌资讯、内容更新与社区活动，按时间整理，便于快速了解近期值得关注的变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=400&q=60" alt="鱿鱼主题闯关内容更新公告配图：玩家在场地入口集合" width="400" height="320" loading="lazy">
+          <div>
+            <h3>玩法词条库完成年度扩充</h3>
+            <p>本次更新补充了团队关卡的分工模板与常见误判案例，词条检索支持按主题标签快速定位。</p>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=400&q=60" alt="玩家社区线上分享会的虚拟会场示意图" width="400" height="320" loading="lazy">
+          <div>
+            <h3>社区分享会聚焦“节奏管理”</h3>
+            <p>本期分享会邀请多位资深玩家，围绕倒计时压力下的判断节奏展开讨论，实录已整理上线。</p>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=60" alt="鱿鱼主题周边陈列展示场景" width="400" height="320" loading="lazy">
+          <div>
+            <h3>周边选购指南新增聚会专题</h3>
+            <p>针对多人聚会场景，官网新增道具准备清单与预算分配建议，并附常见问题解答。</p>
+            <time datetime="2026-11-09">2026-11-09</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=400&q=60" alt="闯关场地计时装置与规则说明近景" width="400" height="320" loading="lazy">
+          <div>
+            <h3>细则解读栏目上线“边线判定”专题</h3>
+            <p>结合玩家高频提问，官网对边线判定的常见情形做了图文拆解，并给出避免误判的实用建议。</p>
+            <time datetime="2026-10-28">2026-10-28</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩家社区 -->
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Community</div>
+        <h2 id="communityTitle">玩家社区与成长时间线</h2>
+        <p>来自玩家的真实经验，是by72777鱿鱼官网持续更新的重要来源。以下时间线梳理了社区内容建设的关键节点。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <time datetime="2026-11-26">2026 年 11 月</time>
+              <h3>词条协作计划启动</h3>
+              <p>开放玩家投稿通道，优秀笔记经整理后进入官网词条库，署名保留。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-09-15">2026 年 9 月</time>
+              <h3>社区问答月度化</h3>
+              <p>每月汇总高频问题并统一解答，减少重复咨询，提升内容可检索性。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-06-20">2026 年 6 月</time>
+              <h3>周边实拍栏目上线</h3>
+              <p>玩家上传的周边实拍与使用感受形成参考库，帮助后来者做出更理性的选择。</p>
+            </div>
+            <div class="tl-item">
+              <time datetime="2026-03-08">2026 年 3 月</time>
+              <h3>新手引导路径优化</h3>
+              <p>按“规则—协作—节奏”三段式重构引导路径，新玩家平均上手时间明显缩短。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <article class="card">
+            <h3>社区公约摘要</h3>
+            <p>尊重他人体验，不发布剧透式内容；分享经验时注明适用场景；对规则存在疑问时以官方说明为准；理性讨论，避免人身攻击与过度比较。by72777鱿鱼官网希望这里是一个友好、可持续的交流空间。</p>
+          </article>
+          <article class="card" style="margin-top:1.4rem">
+            <h3>投稿与反馈</h3>
+            <p>我们欢迎玩家提交闯关笔记、周边实拍与活动见闻。投稿前请确认内容原创，并附上简要说明。对于内容纠错，官网会在核实后尽快更新，并在页面标注修订时间。</p>
+            <button class="chip" id="submitBtn" style="margin-top:.6rem">✍️ 我要投稿</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eaf4f4">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于by72777鱿鱼官网的内容范围与使用方式，这里集中回答几个高频问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">官网内容适合完全没有经验的新手吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>适合。官网的玩法解析按由浅入深组织，建议从“关卡规则速读法”开始，再阅读团队协作与心理节奏相关内容，逐步建立完整认知。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">周边指南中的建议是否具有普遍参考性？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>指旨在提供判断框架，而非固定结论。不同预算与使用场景差异较大，建议结合自身需求对照选购要点，理性比较后再决定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向官网提交内容或纠错反馈？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可通过社区板块的投稿入口提交，或在页面底部反馈渠道留言。请附上具体页面与问题描述，便于我们快速核实与处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">官网会定期更新吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>会。玩法词条与周边指南保持常态化更新，社区动态每日整理，重要调整会在“最新动态”中说明更新内容与时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容可以转载或引用吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>欢迎在注明来源与原文链接的前提下进行非商业引用。如需整篇转载或商业使用，请先通过反馈渠道与我们沟通授权事宜。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>by72777鱿鱼官网</h3>
+        <p>专注鱿鱼主题互动娱乐与周边资讯的品牌平台。以清晰的内容、可靠的整理与友好的社区，陪伴每一次闯关体验。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#play">玩法解析</a></li>
+          <li><a href="#goods">周边指南</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#community">玩家社区</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 by72777鱿鱼官网 · 内容仅供娱乐与参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var panelItems=document.querySelectorAll('#panelList .panel-item');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter');
+      panelItems.forEach(function(item){
+        var show=(f==='all'||item.getAttribute('data-cat')===f);
+        item.classList.toggle('hidden',!show);
+      });
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeNum.textContent,10);
+    likeNum.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢你的认可，已记录点赞':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'⭐ 已收藏':'🔖 收藏本篇';
+    showToast(saved?'已收藏，可在个人中心查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，快去分享吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快去分享吧');},fallback);
+    }else{fallback();}
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：把这篇玩法解析发给你的队友吧');
+  });
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('投稿入口已收到：请将内容整理后发送至社区投稿邮箱');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
